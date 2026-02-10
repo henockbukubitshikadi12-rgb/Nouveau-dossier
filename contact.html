@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-nous | LANOVA SERVICES</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">LANOVA <span>SERVICES</span></a>
+                <input type="checkbox" id="mobile-check">
+                <label for="mobile-check" class="menu-toggle">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </label>
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="realisations.html">Réalisations</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="bg-light section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nous Contacter</h2>
+                <p>Une question ? Une demande de devis ? Nous sommes à votre écoute.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <!-- Info Contact -->
+                <div class="contact-details">
+                    <h3>Nos Coordonnées</h3>
+                    <p style="margin-top: 10px; opacity: 0.9;">Passez nous voir à notre atelier pour discuter de vos projets d'impression.</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Adresse Physique</h4>
+                            <p>Av. de la Paix, Commune de lemba<br>Kinshasa, DRC</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+243 839719772<br>+243 841262089</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@lanovaservices.cd</p>
+                             <p>henockbukubitshikadi12@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/243839719772" class="whatsapp-btn">
+                        <i class="fab fa-whatsapp" style="margin-right: 10px; font-size: 1.2rem;"></i> Discuter sur WhatsApp
+                    </a>
+                </div>
+
+                <!-- Formulaire -->
+                <div class="contact-form">
+                    <h3 style="color: var(--primary-color); margin-bottom: 20px;">Envoyez-nous un message</h3>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Nom Complet</label>
+                            <input type="text" id="name" name="name" required placeholder="Votre nom">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" placeholder="Demande de devis...">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Détails de votre commande..."></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 LANOVA SERVICES – Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
